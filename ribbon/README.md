@@ -17,6 +17,7 @@ This is a modified version of **[ribbon](https://github.com/robonuggets/ribbon) 
 
 - Shows the 5-hour window only, as **used** rather than left, with the reset time in parentheses.
 - Usage and Context each get a rounded pill that fills its half of the band; the band is split 50-50 with a thin divider.
+- The label and percent (for example `Context 85%`) always stay on one line with the bar; the bar shrinks instead.
 - Context is colored by the cache: red while warm, blue while cold. The WARM/COLD box is a rounded drawing.
 - Removed: the 7-day figure, the Show/Hide cache card, the next-message cost, the Robo icon, and the band's own square background (so it sits on the app's rounded box).
 

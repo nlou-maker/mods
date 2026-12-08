@@ -231,7 +231,7 @@ export const register: Register = on => {
           </Box>
         ) : (
           <Box flexDirection="row" alignItems="center" paddingRight={2}>
-            <Text color={shownColor} bold>{`Usage ${usedPct}% `}</Text>
+            <Box flexShrink={0}><Text color={shownColor} bold>{`Usage ${usedPct}% `}</Text></Box>
             {pill('usage-pill', usedPct, shownColor)}
           </Box>
         )}
@@ -246,7 +246,7 @@ export const register: Register = on => {
     const ctxRow =
       ctxLeft === null ? null : (
         <Box key="ctx" flexDirection="row" alignItems="center" paddingRight={2}>
-          <Text color={ctxColor} bold>{`Context ${ctxLeft}% `}</Text>
+          <Box flexShrink={0}><Text color={ctxColor} bold>{`Context ${ctxLeft}% `}</Text></Box>
           {pill('ctx-pill', ctxLeft, ctxColor)}
         </Box>
       )

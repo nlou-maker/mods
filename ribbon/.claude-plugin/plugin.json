@@ -1,6 +1,6 @@
 {
   "name": "ribbon",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "A slim band above the prompt: 5-hour usage as a pill with its reset time, and context left as a pill colored by whether the prompt cache is warm or cold. Based on ribbon by Jay E / RoboNuggets (MIT).",
   "author": {
     "name": "nlou-maker",
