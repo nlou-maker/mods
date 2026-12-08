@@ -1,0 +1,11 @@
+{
+  "name": "nlou-maker-mods",
+  "owner": { "name": "nlou-maker", "url": "https://github.com/nlou-maker" },
+  "plugins": [
+    {
+      "name": "ribbon",
+      "source": "./ribbon",
+      "description": "A slim band above the prompt: 5-hour usage as a pill with its reset time, and context left as a pill colored by whether the prompt cache is warm or cold."
+    }
+  ]
+}

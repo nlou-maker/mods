@@ -1,0 +1,22 @@
+{
+  "name": "ribbon",
+  "version": "1.1.0",
+  "description": "A slim band above the prompt: 5-hour usage as a pill with its reset time, and context left as a pill colored by whether the prompt cache is warm or cold. Based on ribbon by Jay E / RoboNuggets (MIT).",
+  "author": {
+    "name": "nlou-maker",
+    "url": "https://github.com/nlou-maker"
+  },
+  "license": "MIT",
+  "keywords": [
+    "usage",
+    "rate-limit",
+    "prompt-cache",
+    "context",
+    "status",
+    "mod",
+    "claude-code"
+  ],
+  "types": "./types/index.d.ts",
+  "homepage": "https://github.com/nlou-maker/mods",
+  "repository": "https://github.com/nlou-maker/mods"
+}
