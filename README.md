@@ -15,3 +15,9 @@ claude plugin install ribbon --marketplace nlou-maker/mods
 ```
 
 Then start a new session, or run `/reload-plugins`.
+
+## Mac apps
+
+| App | What it does |
+| --- | --- |
+| [Edges](./mac-apps/edges) | Trackpad edges control brightness, volume, zoom, keyboard light, mute and play/pause |
