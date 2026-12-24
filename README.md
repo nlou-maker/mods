@@ -21,3 +21,6 @@ Then start a new session, or run `/reload-plugins`.
 | App | What it does |
 | --- | --- |
 | [Edges](./mac-apps/edges) | Trackpad edges control brightness, volume, zoom, keyboard light, mute and play/pause |
+| [MacEQ](./mac-apps/maceq) | 8-band equalizer with balance, saved for each output device |
+| [YT-MP3](./mac-apps/yt-mp3) | Turns a YouTube link into an MP3 in the Music app, with song details and cover art |
+| [Switchboard](./mac-apps/switchboard) | Big buttons on a tablet that control a Mac |

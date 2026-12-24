@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="t3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14D1B0"/>
+      <stop offset="1" stop-color="#2D5BF2"/>
+    </linearGradient>
+    <linearGradient id="t3i" gradientUnits="userSpaceOnUse" x1="260" y1="220" x2="760" y2="560">
+      <stop offset="0" stop-color="#0FB8A0"/>
+      <stop offset="1" stop-color="#2D5BF2"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#t3)"/>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#gloss)"/>
+  <rect x="232" y="210" width="560" height="360" rx="90" fill="#fff"/>
+  <polygon points="460,310 460,470 590,390" fill="url(#t3i)" stroke="url(#t3i)" stroke-width="34" stroke-linejoin="round"/>
+  <g stroke="#fff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="512" y1="610" x2="512" y2="700"/>
+    <polyline points="462,656 512,706 562,656"/>
+  </g>
+  <rect x="362" y="742" width="300" height="94" rx="47" fill="#fff"/>
+  <text x="512" y="807" text-anchor="middle" font-family="-apple-system, Helvetica Neue, Helvetica, Arial" font-weight="800" font-size="62" fill="#1E86D8" letter-spacing="5">MP3</text>
+</svg>
